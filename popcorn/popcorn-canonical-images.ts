@@ -33,10 +33,18 @@ export interface PopcornImageHistoryDocument {
 export const POPCORN_IMAGE_HISTORY: ReadonlyArray<PopcornImageHistoryEntry> = [
   {
     type: 'gcp-confidential-space',
+    workload: 'browser-runtime@sha256:488912fe515a708bc6c9555cb0a39065e2807435e91822e031f7f2297217e9b3',
+    verifier: 'browser-runtime-attestor@sha256:1b14edf3eb00e6e6b24232fd8cfc90b64b47a7f042f638c4766cc64769caf678',
+    releaseTime: '2026-12-25T13:04:43Z',
+    deprecateTime: null,
+    sourceCommit: 'df4f629e08bbe82c3fd792152b2850ae6f5f0a61',
+  },
+  {
+    type: 'gcp-confidential-space',
     workload: 'browser-runtime@sha256:dbc0fb7eedb635580f27db589ec369efcd03a73058c7714f32448971ca4a76a4',
     verifier: 'browser-runtime-attestor@sha256:ea5c42e98c80d26a2b762276ef2597fa057742029e2a888ab366f7994f512738',
     releaseTime: '2026-12-25T06:34:18Z',
-    deprecateTime: null,
+    deprecateTime: '2026-12-25T13:04:43Z',
     sourceCommit: '74349cd87c2aa87d36fa30c73f864c72b5620656',
   },
   {
